@@ -4,3 +4,6 @@ This final project aims to be the capstone of the Advanced Embedded Linux Develo
 
 # Overview
 https://github.com/cu-ecen-aeld/final-project-TommasoLabieni/wiki/Overview
+
+# How to create the Image
+https://github.com/cu-ecen-aeld/final-project-TommasoLabieni/wiki/Create-Yocto-Image-for-Jetson-Device
