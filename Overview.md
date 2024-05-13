@@ -41,7 +41,7 @@ The planned new contents to be ported are the following:
 Not applicable.
 
 # Source Code Organization
-- Yocto Repository will be hosted in this [repository](https://github.com/TommasoLabieni/MMR-Yocto-Image/tree/main).
+- Yocto Repository is hosted in this [repository](https://github.com/TommasoLabieni/MMR-Yocto-Image/tree/main).
 
 - TkDNN code will be hosted in this [repository](https://github.com/TommasoLabieni/TkDNN-ROS2/tree/main).
 
