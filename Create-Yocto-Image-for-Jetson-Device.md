@@ -13,10 +13,10 @@ Here are the steps to create the Yocto Image for your jetson device:
         $ git submodule update --init
         $ . ./setup-env --machine <your-jetson-device>
 
-To get a complete list of devices, execute:
+   To get a complete list of devices, execute:
 
         $ . ./setup-env --help
 
-After that, create the Image using:
+3. After that, create the Image using:
 
         $ bitbake tegra-mmr-image
